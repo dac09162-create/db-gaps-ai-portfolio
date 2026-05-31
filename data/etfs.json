@@ -1,0 +1,1882 @@
+[
+  {
+    "ticker": "A411060",
+    "code": "411060",
+    "name": "ACE KRX금현물",
+    "aum": 52302.95139554,
+    "index": "KRX 금현물지수",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "411060.KS"
+  },
+  {
+    "ticker": "A144600",
+    "code": "144600",
+    "name": "KODEX 은선물(H)",
+    "aum": 14590.15502544,
+    "index": "S&P GSCI Silver Index(TR)",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "144600.KS"
+  },
+  {
+    "ticker": "A132030",
+    "code": "132030",
+    "name": "KODEX 골드선물(H)",
+    "aum": 4821.2741359,
+    "index": "S&P GSCI Gold Index(TR)",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "132030.KS"
+  },
+  {
+    "ticker": "A261220",
+    "code": "261220",
+    "name": "KODEX WTI원유선물(H)",
+    "aum": 1428.2239267,
+    "index": "S&P GSCI Crude Oil Index ER",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "261220.KS"
+  },
+  {
+    "ticker": "A261240",
+    "code": "261240",
+    "name": "KODEX 미국달러선물",
+    "aum": 723.62572938,
+    "index": "미국달러 선물지수",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "261240.KS"
+  },
+  {
+    "ticker": "A292560",
+    "code": "292560",
+    "name": "TIGER 일본엔선물",
+    "aum": 541.54961751,
+    "index": "엔선물지수",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "292560.KS"
+  },
+  {
+    "ticker": "A271060",
+    "code": "271060",
+    "name": "KODEX 3대농산물선물(H)",
+    "aum": 252.19357923,
+    "index": "S&P GSCI Grains Select Index Excess Return",
+    "assetType": "위험",
+    "category": "FX 및 원자재",
+    "yahooSymbol": "271060.KS"
+  },
+  {
+    "ticker": "A360750",
+    "code": "360750",
+    "name": "TIGER 미국S&P500",
+    "aum": 147821.0401322,
+    "index": "S&P 500",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "360750.KS"
+  },
+  {
+    "ticker": "A379800",
+    "code": "379800",
+    "name": "KODEX 미국S&P500",
+    "aum": 81089.23113207,
+    "index": "S&P 500",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "379800.KS"
+  },
+  {
+    "ticker": "A133690",
+    "code": "133690",
+    "name": "TIGER 미국나스닥100",
+    "aum": 79730.24624513,
+    "index": "NASDAQ 100",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "133690.KS"
+  },
+  {
+    "ticker": "A379810",
+    "code": "379810",
+    "name": "KODEX 미국나스닥100",
+    "aum": 55318.52446159,
+    "index": "NASDAQ 100",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "379810.KS"
+  },
+  {
+    "ticker": "A381180",
+    "code": "381180",
+    "name": "TIGER 미국필라델피아반도체나스닥",
+    "aum": 34100.0897038,
+    "index": "PHLX Semiconductor Sector Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "381180.KS"
+  },
+  {
+    "ticker": "A360200",
+    "code": "360200",
+    "name": "ACE 미국S&P500",
+    "aum": 33474.88036791,
+    "index": "S&P 500",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "360200.KS"
+  },
+  {
+    "ticker": "A367380",
+    "code": "367380",
+    "name": "ACE 미국나스닥100",
+    "aum": 27322.95636301,
+    "index": "NASDAQ 100",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "367380.KS"
+  },
+  {
+    "ticker": "A379780",
+    "code": "379780",
+    "name": "RISE 미국S&P500",
+    "aum": 14146.62543401,
+    "index": "S&P 500",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "379780.KS"
+  },
+  {
+    "ticker": "A371160",
+    "code": "371160",
+    "name": "TIGER 차이나항셍테크",
+    "aum": 9133.67859973,
+    "index": "Hang Seng TECH Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "371160.KS"
+  },
+  {
+    "ticker": "A449180",
+    "code": "449180",
+    "name": "KODEX 미국S&P500(H)",
+    "aum": 6946.3600924,
+    "index": "S&P 500",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "449180.KS"
+  },
+  {
+    "ticker": "A251350",
+    "code": "251350",
+    "name": "KODEX 선진국MSCI World",
+    "aum": 4913.47326219,
+    "index": "MSCI World",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "251350.KS"
+  },
+  {
+    "ticker": "A448290",
+    "code": "448290",
+    "name": "TIGER 미국S&P500TR(H)",
+    "aum": 4370.67962407,
+    "index": "S&P 500 Total Return Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "448290.KS"
+  },
+  {
+    "ticker": "A241180",
+    "code": "241180",
+    "name": "TIGER 일본니케이225",
+    "aum": 4278.64264062,
+    "index": "Nikkei 225",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "241180.KS"
+  },
+  {
+    "ticker": "A453810",
+    "code": "453810",
+    "name": "KODEX 인도Nifty50",
+    "aum": 4102.83897848,
+    "index": "Nifty 50 Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "453810.KS"
+  },
+  {
+    "ticker": "A453870",
+    "code": "453870",
+    "name": "TIGER 인도니프티50",
+    "aum": 3951.46661363,
+    "index": "Nifty 50 Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "453870.KS"
+  },
+  {
+    "ticker": "A245710",
+    "code": "245710",
+    "name": "ACE 베트남VN30(합성)",
+    "aum": 3154.62433865,
+    "index": "VN30 Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "245710.KS"
+  },
+  {
+    "ticker": "A448300",
+    "code": "448300",
+    "name": "TIGER 미국나스닥100TR(H)",
+    "aum": 2963.06423559,
+    "index": "NASDAQ-100 Total Return Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "448300.KS"
+  },
+  {
+    "ticker": "A283580",
+    "code": "283580",
+    "name": "KODEX 차이나CSI300",
+    "aum": 2824.81245406,
+    "index": "CSI 300",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "283580.KS"
+  },
+  {
+    "ticker": "A200250",
+    "code": "200250",
+    "name": "KIWOOM 인도Nifty50(합성)",
+    "aum": 2214.59967708,
+    "index": "Nifty 50 Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "200250.KS"
+  },
+  {
+    "ticker": "A414780",
+    "code": "414780",
+    "name": "TIGER 차이나과창판STAR50(합성)",
+    "aum": 2067.58432723,
+    "index": "STAR 50 Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "414780.KS"
+  },
+  {
+    "ticker": "A372330",
+    "code": "372330",
+    "name": "KODEX 차이나항셍테크",
+    "aum": 1627.12416371,
+    "index": "Hang Seng TECH Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "372330.KS"
+  },
+  {
+    "ticker": "A192090",
+    "code": "192090",
+    "name": "TIGER 차이나CSI300",
+    "aum": 1574.78748503,
+    "index": "CSI 300",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "192090.KS"
+  },
+  {
+    "ticker": "A219480",
+    "code": "219480",
+    "name": "KODEX 미국S&P500선물(H)",
+    "aum": 1436.650814,
+    "index": "S&P 500 Futures Total Return Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "219480.KS"
+  },
+  {
+    "ticker": "A245340",
+    "code": "245340",
+    "name": "TIGER 미국다우존스30",
+    "aum": 1412.07205194,
+    "index": "Dow Jones Industrial Average",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "245340.KS"
+  },
+  {
+    "ticker": "A168580",
+    "code": "168580",
+    "name": "ACE 중국본토CSI300",
+    "aum": 1301.29454887,
+    "index": "CSI 300",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "168580.KS"
+  },
+  {
+    "ticker": "A488500",
+    "code": "488500",
+    "name": "TIGER 미국S&P500동일가중",
+    "aum": 1293.16050475,
+    "index": "S&P 500 Equal Weight Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "488500.KS"
+  },
+  {
+    "ticker": "A304940",
+    "code": "304940",
+    "name": "KODEX 미국나스닥100선물(H)",
+    "aum": 1056.12884844,
+    "index": "NASDAQ 100",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "304940.KS"
+  },
+  {
+    "ticker": "A143850",
+    "code": "143850",
+    "name": "TIGER 미국S&P500선물(H)",
+    "aum": 981.53194262,
+    "index": "S&P 500 Futures Index(ER)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "143850.KS"
+  },
+  {
+    "ticker": "A195980",
+    "code": "195980",
+    "name": "PLUS 신흥국MSCI(합성 H)",
+    "aum": 919.82983884,
+    "index": "MSCI EM Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "195980.KS"
+  },
+  {
+    "ticker": "A101280",
+    "code": "101280",
+    "name": "KODEX 일본TOPIX100",
+    "aum": 623.78675844,
+    "index": "TOPIX100",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "101280.KS"
+  },
+  {
+    "ticker": "A099140",
+    "code": "099140",
+    "name": "KODEX 차이나H",
+    "aum": 436.95107875,
+    "index": "HSCEI (Hang Seng China Enterprise Index)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "099140.KS"
+  },
+  {
+    "ticker": "A245360",
+    "code": "245360",
+    "name": "TIGER 차이나HSCEI",
+    "aum": 400.07730071,
+    "index": "HSCEI (Hang Seng China Enterprise Index)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "245360.KS"
+  },
+  {
+    "ticker": "A238720",
+    "code": "238720",
+    "name": "ACE 일본Nikkei225(H)",
+    "aum": 359.37966694,
+    "index": "Nikkei 225",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "238720.KS"
+  },
+  {
+    "ticker": "A195930",
+    "code": "195930",
+    "name": "TIGER 유로스탁스50(합성 H)",
+    "aum": 353.90971562,
+    "index": "EURO STOXX50",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "195930.KS"
+  },
+  {
+    "ticker": "A256440",
+    "code": "256440",
+    "name": "ACE 인도네시아MSCI(합성)",
+    "aum": 345.25580522,
+    "index": "MSCI Indonesia Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "256440.KS"
+  },
+  {
+    "ticker": "A280930",
+    "code": "280930",
+    "name": "KODEX 미국러셀2000(H)",
+    "aum": 326.19513723,
+    "index": "FTSE Russell 2000 Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "280930.KS"
+  },
+  {
+    "ticker": "A195970",
+    "code": "195970",
+    "name": "PLUS 선진국MSCI(합성 H)",
+    "aum": 243.51877125,
+    "index": "MSCI EAFE Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "195970.KS"
+  },
+  {
+    "ticker": "A250730",
+    "code": "250730",
+    "name": "RISE 차이나HSCEI(H)",
+    "aum": 171.73961487,
+    "index": "HSCEI (Hang Seng China Enterprise Index)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "250730.KS"
+  },
+  {
+    "ticker": "A291130",
+    "code": "291130",
+    "name": "ACE 멕시코MSCI(합성)",
+    "aum": 170.92915275,
+    "index": "MSCI MEXICO IMI 25/50 Price return Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "291130.KS"
+  },
+  {
+    "ticker": "A195920",
+    "code": "195920",
+    "name": "TIGER 일본TOPIX(합성 H)",
+    "aum": 159.48014693,
+    "index": "TOPIX",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "195920.KS"
+  },
+  {
+    "ticker": "A310080",
+    "code": "310080",
+    "name": "RISE 중국MSCI China(H)",
+    "aum": 119.46727456,
+    "index": "MSCI China NTR Index(USD) (Net Total Return)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "310080.KS"
+  },
+  {
+    "ticker": "A105010",
+    "code": "105010",
+    "name": "TIGER 라틴35",
+    "aum": 113.11875027,
+    "index": "BNY Latin America 35 ADR Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "105010.KS"
+  },
+  {
+    "ticker": "A379790",
+    "code": "379790",
+    "name": "RISE 유로스탁스50(H)",
+    "aum": 108.9733304,
+    "index": "EURO STOXX50",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "379790.KS"
+  },
+  {
+    "ticker": "A411860",
+    "code": "411860",
+    "name": "KIWOOM 독일DAX",
+    "aum": 103.79447883,
+    "index": "DAX Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "411860.KS"
+  },
+  {
+    "ticker": "A499150",
+    "code": "499150",
+    "name": "SOL 미국S&P500엔화노출(H)",
+    "aum": 84.53536625,
+    "index": "S&P500 Yen Hedged Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "499150.KS"
+  },
+  {
+    "ticker": "A189400",
+    "code": "189400",
+    "name": "PLUS 글로벌MSCI(합성 H)",
+    "aum": 69.73852927,
+    "index": "MSCI ACWI Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "189400.KS"
+  },
+  {
+    "ticker": "A261920",
+    "code": "261920",
+    "name": "ACE 필리핀MSCI(합성)",
+    "aum": 56.74640747,
+    "index": "MSCI Philippines IMI Index",
+    "assetType": "위험",
+    "category": "해외주식_지수",
+    "yahooSymbol": "261920.KS"
+  },
+  {
+    "ticker": "A381170",
+    "code": "381170",
+    "name": "TIGER 미국테크TOP10 INDXX",
+    "aum": 38009.08677385,
+    "index": "Indxx US Tech Top 10 Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "381170.KS"
+  },
+  {
+    "ticker": "A458730",
+    "code": "458730",
+    "name": "TIGER 미국배당다우존스",
+    "aum": 30378.54142589,
+    "index": "Dow Jones U.S. Dividend 100 Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "458730.KS"
+  },
+  {
+    "ticker": "A487230",
+    "code": "487230",
+    "name": "KODEX 미국AI전력핵심인프라",
+    "aum": 13630.66851865,
+    "index": "iSelect 미국AI전력핵심인프라 지수(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "487230.KS"
+  },
+  {
+    "ticker": "A371460",
+    "code": "371460",
+    "name": "TIGER 차이나전기차SOLACTIVE",
+    "aum": 13027.2189171,
+    "index": "Solactive China Electric Vehicle and Battery Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "371460.KS"
+  },
+  {
+    "ticker": "A457480",
+    "code": "457480",
+    "name": "ACE 테슬라밸류체인액티브",
+    "aum": 11486.55027159,
+    "index": "Bloomberg EV Supporters Plus Tesla Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "457480.KS"
+  },
+  {
+    "ticker": "A456600",
+    "code": "456600",
+    "name": "TIME 글로벌AI인공지능액티브",
+    "aum": 10743.73077435,
+    "index": "Solactive Global Artificial Intelligence 지수",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "456600.KS"
+  },
+  {
+    "ticker": "A465580",
+    "code": "465580",
+    "name": "ACE 미국빅테크TOP7 Plus",
+    "aum": 9716.32714828,
+    "index": "Solactive US Big Tech Top 7 Plus Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "465580.KS"
+  },
+  {
+    "ticker": "A446770",
+    "code": "446770",
+    "name": "ACE 글로벌반도체TOP4 Plus",
+    "aum": 9671.13412051,
+    "index": "Solactive Global Semiconductor TOP4 Plus Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "446770.KS"
+  },
+  {
+    "ticker": "A446720",
+    "code": "446720",
+    "name": "SOL 미국배당다우존스",
+    "aum": 9140.28591506,
+    "index": "Dow Jones U.S. Dividend 100 Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "446720.KS"
+  },
+  {
+    "ticker": "A497570",
+    "code": "497570",
+    "name": "TIGER 미국필라델피아AI반도체나스닥",
+    "aum": 8188.1030843,
+    "index": "PHLX US AI Semiconductor 지수 (PR)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "497570.KS"
+  },
+  {
+    "ticker": "A402970",
+    "code": "402970",
+    "name": "ACE 미국배당다우존스",
+    "aum": 7816.95914942,
+    "index": "Dow Jones U.S. Dividend 100 Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "402970.KS"
+  },
+  {
+    "ticker": "A390390",
+    "code": "390390",
+    "name": "KODEX 미국반도체",
+    "aum": 7809.37329928,
+    "index": "MVIS US Listed Semiconductor 25 Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "390390.KS"
+  },
+  {
+    "ticker": "A452360",
+    "code": "452360",
+    "name": "SOL 미국배당다우존스(H)",
+    "aum": 2026.47198821,
+    "index": "Dow Jones U.S. Dividend 100 Price Return Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "452360.KS"
+  },
+  {
+    "ticker": "A182480",
+    "code": "182480",
+    "name": "TIGER 미국MSCI리츠(합성 H)",
+    "aum": 1665.71720481,
+    "index": "MSCI US REIT INDEX",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "182480.KS"
+  },
+  {
+    "ticker": "A429000",
+    "code": "429000",
+    "name": "TIGER 미국S&P500배당귀족",
+    "aum": 1555.68388744,
+    "index": "S&P 500 Dividend Aristocrats 지수 (Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "429000.KS"
+  },
+  {
+    "ticker": "A463680",
+    "code": "463680",
+    "name": "KODEX 미국S&P500테크놀로지",
+    "aum": 648.29648951,
+    "index": "S&P Technology Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "463680.KS"
+  },
+  {
+    "ticker": "A453640",
+    "code": "453640",
+    "name": "KODEX 미국S&P500헬스케어",
+    "aum": 642.90036558,
+    "index": "S&P Health Care Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "453640.KS"
+  },
+  {
+    "ticker": "A200030",
+    "code": "200030",
+    "name": "KODEX 미국S&P500산업재(합성)",
+    "aum": 500.19536821,
+    "index": "S&P Select Sector Industrial Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "200030.KS"
+  },
+  {
+    "ticker": "A453650",
+    "code": "453650",
+    "name": "KODEX 미국S&P500금융",
+    "aum": 435.12509979,
+    "index": "S&P Financial Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "453650.KS"
+  },
+  {
+    "ticker": "A218420",
+    "code": "218420",
+    "name": "KODEX 미국S&P500에너지(합성)",
+    "aum": 409.68487661,
+    "index": "S&P Select Sector Energy Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "218420.KS"
+  },
+  {
+    "ticker": "A352560",
+    "code": "352560",
+    "name": "KODEX 미국부동산리츠(H)",
+    "aum": 332.26324968,
+    "index": "Dow Jones U.S. Real Estate PR Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "352560.KS"
+  },
+  {
+    "ticker": "A493420",
+    "code": "493420",
+    "name": "SOL 미국배당다우존스TR",
+    "aum": 325.28881679,
+    "index": "Dow Jones U.S. Dividend 100 Index(TR)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "493420.KS"
+  },
+  {
+    "ticker": "A287180",
+    "code": "287180",
+    "name": "PLUS 미국나스닥테크",
+    "aum": 315.58439349,
+    "index": "NASDAQ 100 Technology Sector Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "287180.KS"
+  },
+  {
+    "ticker": "A245350",
+    "code": "245350",
+    "name": "TIGER 유로스탁스배당30",
+    "aum": 295.79144886,
+    "index": "Euro STOXX Select Dividend 30",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "245350.KS"
+  },
+  {
+    "ticker": "A494410",
+    "code": "494410",
+    "name": "PLUS 미국S&P500성장주",
+    "aum": 287.36218069,
+    "index": "S&P 500 Growth Index(PR)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "494410.KS"
+  },
+  {
+    "ticker": "A460660",
+    "code": "460660",
+    "name": "RISE 미국S&P배당킹",
+    "aum": 244.9311814,
+    "index": "S&P Dividend Monarchs Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "460660.KS"
+  },
+  {
+    "ticker": "A185680",
+    "code": "185680",
+    "name": "KODEX 미국S&P바이오(합성)",
+    "aum": 199.78889657,
+    "index": "S&P Biotechnology Select Industry Index",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "185680.KS"
+  },
+  {
+    "ticker": "A453630",
+    "code": "453630",
+    "name": "KODEX 미국S&P500필수소비재",
+    "aum": 176.08321531,
+    "index": "S&P Consumer Staples Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "453630.KS"
+  },
+  {
+    "ticker": "A463640",
+    "code": "463640",
+    "name": "KODEX 미국S&P500유틸리티",
+    "aum": 161.80314041,
+    "index": "S&P Utilities Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "463640.KS"
+  },
+  {
+    "ticker": "A453660",
+    "code": "453660",
+    "name": "KODEX 미국S&P500경기소비재",
+    "aum": 138.52085664,
+    "index": "S&P Consumer Discretionary Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "453660.KS"
+  },
+  {
+    "ticker": "A463690",
+    "code": "463690",
+    "name": "KODEX 미국S&P500커뮤니케이션",
+    "aum": 130.98192603,
+    "index": "S&P Communication Services Select Sector Index(Price Return)",
+    "assetType": "위험",
+    "category": "해외주식_섹터",
+    "yahooSymbol": "463690.KS"
+  },
+  {
+    "ticker": "A069500",
+    "code": "069500",
+    "name": "KODEX 200",
+    "aum": 164802.59556095,
+    "index": "코스피 200",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "069500.KS"
+  },
+  {
+    "ticker": "A229200",
+    "code": "229200",
+    "name": "KODEX 코스닥150",
+    "aum": 71838.79304107,
+    "index": "코스닥 150",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "229200.KS"
+  },
+  {
+    "ticker": "A102110",
+    "code": "102110",
+    "name": "TIGER 200",
+    "aum": 67897.05677716,
+    "index": "코스피 200",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "102110.KS"
+  },
+  {
+    "ticker": "A278530",
+    "code": "278530",
+    "name": "KODEX 200TR",
+    "aum": 52559.35871376,
+    "index": "코스피 200 TR지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "278530.KS"
+  },
+  {
+    "ticker": "A310970",
+    "code": "310970",
+    "name": "TIGER MSCI Korea TR",
+    "aum": 39379.61457691,
+    "index": "MSCI Korea TR Index",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "310970.KS"
+  },
+  {
+    "ticker": "A148020",
+    "code": "148020",
+    "name": "RISE 200",
+    "aum": 29006.76641124,
+    "index": "코스피 200",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "148020.KS"
+  },
+  {
+    "ticker": "A232080",
+    "code": "232080",
+    "name": "TIGER 코스닥150",
+    "aum": 22097.70976952,
+    "index": "코스닥 150",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "232080.KS"
+  },
+  {
+    "ticker": "A278540",
+    "code": "278540",
+    "name": "KODEX MSCI Korea TR",
+    "aum": 21215.88895186,
+    "index": "MSCI Korea TR Index",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "278540.KS"
+  },
+  {
+    "ticker": "A294400",
+    "code": "294400",
+    "name": "KIWOOM 200TR",
+    "aum": 15374.80251041,
+    "index": "코스피 200 TR지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "294400.KS"
+  },
+  {
+    "ticker": "A152100",
+    "code": "152100",
+    "name": "PLUS 200",
+    "aum": 13051.44116276,
+    "index": "코스피 200",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "152100.KS"
+  },
+  {
+    "ticker": "A226490",
+    "code": "226490",
+    "name": "KODEX 코스피",
+    "aum": 7938.61869352,
+    "index": "코스피지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "226490.KS"
+  },
+  {
+    "ticker": "A361580",
+    "code": "361580",
+    "name": "RISE 200TR",
+    "aum": 3842.07589227,
+    "index": "코스피 200 TR지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "361580.KS"
+  },
+  {
+    "ticker": "A277630",
+    "code": "277630",
+    "name": "TIGER 코스피",
+    "aum": 3809.66320904,
+    "index": "코스피지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "277630.KS"
+  },
+  {
+    "ticker": "A295040",
+    "code": "295040",
+    "name": "SOL 200TR",
+    "aum": 3540.29384011,
+    "index": "코스피 200 TR지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "295040.KS"
+  },
+  {
+    "ticker": "A302450",
+    "code": "302450",
+    "name": "RISE 코스피",
+    "aum": 3310.39254776,
+    "index": "코스피지수",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "302450.KS"
+  },
+  {
+    "ticker": "A328370",
+    "code": "328370",
+    "name": "PLUS 코스피TR",
+    "aum": 1070.4305639,
+    "index": "코스피 TR",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "328370.KS"
+  },
+  {
+    "ticker": "A156080",
+    "code": "156080",
+    "name": "KODEX MSCI Korea",
+    "aum": 293.6822261,
+    "index": "MSCI Korea Index",
+    "assetType": "위험",
+    "category": "국내주식_지수",
+    "yahooSymbol": "156080.KS"
+  },
+  {
+    "ticker": "A091160",
+    "code": "091160",
+    "name": "KODEX 반도체",
+    "aum": 36018.93984766,
+    "index": "KRX 반도체",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "091160.KS"
+  },
+  {
+    "ticker": "A161510",
+    "code": "161510",
+    "name": "PLUS 고배당주",
+    "aum": 23624.02480438,
+    "index": "FnGuide 배당주 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "161510.KS"
+  },
+  {
+    "ticker": "A102780",
+    "code": "102780",
+    "name": "KODEX 삼성그룹",
+    "aum": 23508.25273202,
+    "index": "MKF 삼성그룹지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "102780.KS"
+  },
+  {
+    "ticker": "A395160",
+    "code": "395160",
+    "name": "KODEX AI반도체",
+    "aum": 20947.40437176,
+    "index": "FnGuide AI반도체지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "395160.KS"
+  },
+  {
+    "ticker": "A466920",
+    "code": "466920",
+    "name": "SOL 조선TOP3플러스",
+    "aum": 18733.22514037,
+    "index": "FnGuide 조선TOP3플러스지수(PR)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "466920.KS"
+  },
+  {
+    "ticker": "A305720",
+    "code": "305720",
+    "name": "KODEX 2차전지산업",
+    "aum": 18187.23424519,
+    "index": "FnGuide 2차전지 산업 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "305720.KS"
+  },
+  {
+    "ticker": "A449450",
+    "code": "449450",
+    "name": "PLUS K방산",
+    "aum": 17802.52742971,
+    "index": "FnGuide K-방위산업 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "449450.KS"
+  },
+  {
+    "ticker": "A487240",
+    "code": "487240",
+    "name": "KODEX AI전력핵심설비",
+    "aum": 15913.74503525,
+    "index": "iSelect AI 전력핵심설비 지수(Price Return)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "487240.KS"
+  },
+  {
+    "ticker": "A395270",
+    "code": "395270",
+    "name": "HANARO Fn K-반도체",
+    "aum": 14663.99750144,
+    "index": "FnGuide K-반도체 지수 (시장가격)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "395270.KS"
+  },
+  {
+    "ticker": "A315930",
+    "code": "315930",
+    "name": "KODEX Top5PlusTR",
+    "aum": 13674.73402328,
+    "index": "FnGuide TOP 5 Plus Total Return 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "315930.KS"
+  },
+  {
+    "ticker": "A305540",
+    "code": "305540",
+    "name": "TIGER 2차전지테마",
+    "aum": 11376.40737456,
+    "index": "WISE 2차전지 테마 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "305540.KS"
+  },
+  {
+    "ticker": "A494670",
+    "code": "494670",
+    "name": "TIGER 조선TOP10",
+    "aum": 9938.3736158,
+    "index": "iSelect 조선TOP10 Index(PR)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "494670.KS"
+  },
+  {
+    "ticker": "A445290",
+    "code": "445290",
+    "name": "KODEX 로봇액티브",
+    "aum": 9792.87505888,
+    "index": "iSelect K-로봇테마 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "445290.KS"
+  },
+  {
+    "ticker": "A455850",
+    "code": "455850",
+    "name": "SOL AI반도체소부장",
+    "aum": 9686.72377793,
+    "index": "FnGuide AI 반도체 소부장 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "455850.KS"
+  },
+  {
+    "ticker": "A466940",
+    "code": "466940",
+    "name": "TIGER 은행고배당플러스TOP10",
+    "aum": 9364.29343773,
+    "index": "FnGuide 은행고배당플러스TOP10 지수(시장가격 지수)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "466940.KS"
+  },
+  {
+    "ticker": "A463250",
+    "code": "463250",
+    "name": "TIGER K방산&우주",
+    "aum": 8830.14076037,
+    "index": "iSelect K방산&우주",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "463250.KS"
+  },
+  {
+    "ticker": "A139260",
+    "code": "139260",
+    "name": "TIGER 200 IT",
+    "aum": 8198.71588545,
+    "index": "코스피 200 정보기술",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139260.KS"
+  },
+  {
+    "ticker": "A462010",
+    "code": "462010",
+    "name": "TIGER 2차전지소재Fn",
+    "aum": 7840.26428708,
+    "index": "FnGuide 2차전지소재 (Price Return) 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "462010.KS"
+  },
+  {
+    "ticker": "A434730",
+    "code": "434730",
+    "name": "HANARO 원자력iSelect",
+    "aum": 7364.12531036,
+    "index": "iSelect 원자력지수 (시장가격)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "434730.KS"
+  },
+  {
+    "ticker": "A091180",
+    "code": "091180",
+    "name": "KODEX 자동차",
+    "aum": 5224.28391859,
+    "index": "KRX 자동차",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "091180.KS"
+  },
+  {
+    "ticker": "A091170",
+    "code": "091170",
+    "name": "KODEX 은행",
+    "aum": 4568.92863147,
+    "index": "KRX 은행",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "091170.KS"
+  },
+  {
+    "ticker": "A139230",
+    "code": "139230",
+    "name": "TIGER 200 중공업",
+    "aum": 3927.91921249,
+    "index": "코스피 200 중공업",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139230.KS"
+  },
+  {
+    "ticker": "A325010",
+    "code": "325010",
+    "name": "KODEX 성장주",
+    "aum": 1495.12828363,
+    "index": "FnGuide 성장 지수(PR)",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "325010.KS"
+  },
+  {
+    "ticker": "A363580",
+    "code": "363580",
+    "name": "KODEX 200IT TR",
+    "aum": 1020.94098663,
+    "index": "코스피 200 정보기술 TR",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "363580.KS"
+  },
+  {
+    "ticker": "A139220",
+    "code": "139220",
+    "name": "TIGER 200 건설",
+    "aum": 491.46616595,
+    "index": "코스피 200 건설",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139220.KS"
+  },
+  {
+    "ticker": "A139270",
+    "code": "139270",
+    "name": "TIGER 200 금융",
+    "aum": 429.70847057,
+    "index": "코스피 200 금융",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139270.KS"
+  },
+  {
+    "ticker": "A227540",
+    "code": "227540",
+    "name": "TIGER 200 헬스케어",
+    "aum": 315.63668128,
+    "index": "코스피 200 헬스케어",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "227540.KS"
+  },
+  {
+    "ticker": "A147970",
+    "code": "147970",
+    "name": "TIGER 모멘텀",
+    "aum": 294.15219844,
+    "index": "FnGuide 모멘텀 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "147970.KS"
+  },
+  {
+    "ticker": "A139250",
+    "code": "139250",
+    "name": "TIGER 200 에너지화학",
+    "aum": 288.29418293,
+    "index": "코스피 200 에너지/화학",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139250.KS"
+  },
+  {
+    "ticker": "A174350",
+    "code": "174350",
+    "name": "TIGER 로우볼",
+    "aum": 94.18999758,
+    "index": "FnGuide 로우볼 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "174350.KS"
+  },
+  {
+    "ticker": "A227550",
+    "code": "227550",
+    "name": "TIGER 200 산업재",
+    "aum": 90.99158046,
+    "index": "코스피 200 산업재",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "227550.KS"
+  },
+  {
+    "ticker": "A227570",
+    "code": "227570",
+    "name": "TIGER 우량가치",
+    "aum": 87.81657194,
+    "index": "FnGuide 퀄리티 밸류 지수",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "227570.KS"
+  },
+  {
+    "ticker": "A139290",
+    "code": "139290",
+    "name": "TIGER 200 경기소비재",
+    "aum": 83.22098393,
+    "index": "코스피 200 경기소비재",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139290.KS"
+  },
+  {
+    "ticker": "A139240",
+    "code": "139240",
+    "name": "TIGER 200 철강소재",
+    "aum": 72.16454663,
+    "index": "코스피 200 철강/소재",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "139240.KS"
+  },
+  {
+    "ticker": "A315270",
+    "code": "315270",
+    "name": "TIGER 200커뮤니케이션서비스",
+    "aum": 65.70773716,
+    "index": "코스피 200 커뮤니케이션서비스",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "315270.KS"
+  },
+  {
+    "ticker": "A227560",
+    "code": "227560",
+    "name": "TIGER 200 생활소비재",
+    "aum": 42.02337876,
+    "index": "코스피 200 생활소비재",
+    "assetType": "위험",
+    "category": "국내주식_섹터",
+    "yahooSymbol": "227560.KS"
+  },
+  {
+    "ticker": "A459580",
+    "code": "459580",
+    "name": "KODEX CD금리액티브(합성)",
+    "aum": 79731.37553964,
+    "index": "KAP 양도성예금증서(CD)금리지수(총수익지수)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "459580.KS"
+  },
+  {
+    "ticker": "A488770",
+    "code": "488770",
+    "name": "KODEX 머니마켓액티브",
+    "aum": 72891.10641535,
+    "index": "KAP MMF 지수(TR)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "488770.KS"
+  },
+  {
+    "ticker": "A423160",
+    "code": "423160",
+    "name": "KODEX KOFR금리액티브(합성)",
+    "aum": 43045.32486774,
+    "index": "KOFR 지수",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "423160.KS"
+  },
+  {
+    "ticker": "A455890",
+    "code": "455890",
+    "name": "RISE 머니마켓액티브",
+    "aum": 22405.60647748,
+    "index": "KIS 시가평가 MMF 지수 (총수익지수)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "455890.KS"
+  },
+  {
+    "ticker": "A469830",
+    "code": "469830",
+    "name": "SOL 초단기채권액티브",
+    "aum": 9091.97106436,
+    "index": "KAP 단기자금시장지수",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "469830.KS"
+  },
+  {
+    "ticker": "A153130",
+    "code": "153130",
+    "name": "KODEX 단기채권",
+    "aum": 7321.47900431,
+    "index": "KRW Cash Index(총수익)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "153130.KS"
+  },
+  {
+    "ticker": "A456610",
+    "code": "456610",
+    "name": "TIGER 미국달러SOFR금리액티브(합성)",
+    "aum": 6550.23731659,
+    "index": "Solactive SOFR Daily Total Return Index",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "456610.KS"
+  },
+  {
+    "ticker": "A196230",
+    "code": "196230",
+    "name": "RISE 단기통안채",
+    "aum": 2080.71810414,
+    "index": "KIS MSB 5M Index(총수익)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "196230.KS"
+  },
+  {
+    "ticker": "A455960",
+    "code": "455960",
+    "name": "RISE 미국달러SOFR금리액티브(합성)",
+    "aum": 601.50426212,
+    "index": "KAP SOFR 지수",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "455960.KS"
+  },
+  {
+    "ticker": "A468370",
+    "code": "468370",
+    "name": "KODEX iShares미국인플레이션국채액티브",
+    "aum": 187.26915085,
+    "index": "ICE U.S. Treasury Inflation Linked Bond Index(Total Return)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "468370.KS"
+  },
+  {
+    "ticker": "A430500",
+    "code": "430500",
+    "name": "KIWOOM 물가채KIS",
+    "aum": 112.90431506,
+    "index": "KIS TIPS 지수 (Total Return)",
+    "assetType": "안전",
+    "category": "금리연계형/초단기채권",
+    "yahooSymbol": "430500.KS"
+  },
+  {
+    "ticker": "A458260",
+    "code": "458260",
+    "name": "TIGER 미국투자등급회사채액티브(H)",
+    "aum": 2882.62280556,
+    "index": "iBoxx USD Liquid Investment Grade Index(Price Return)",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "458260.KS"
+  },
+  {
+    "ticker": "A468380",
+    "code": "468380",
+    "name": "KODEX iShares미국하이일드액티브",
+    "aum": 1160.24404347,
+    "index": "ICE BofAML US HY Constrained Index(Total Return)",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "468380.KS"
+  },
+  {
+    "ticker": "A455660",
+    "code": "455660",
+    "name": "ACE 미국하이일드액티브(H)",
+    "aum": 528.13479198,
+    "index": "Markit iBoxx USD Liquid High Yield Total Return Index",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "455660.KS"
+  },
+  {
+    "ticker": "A468630",
+    "code": "468630",
+    "name": "KODEX iShares미국투자등급회사채액티브",
+    "aum": 366.76562888,
+    "index": "Markit iBoxx USD Liquid Investment Grade Index(Total Return)",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "468630.KS"
+  },
+  {
+    "ticker": "A332620",
+    "code": "332620",
+    "name": "PLUS 미국장기우량회사채",
+    "aum": 208.04740072,
+    "index": "ICE BofaAML 15+ Year AAA-A US Corporate Index(총수익지수)",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "332620.KS"
+  },
+  {
+    "ticker": "A332610",
+    "code": "332610",
+    "name": "PLUS 미국단기회사채(AAA~A)",
+    "aum": 131.19421742,
+    "index": "ICE BofaAML 1-3 Year AAA-A US Corporate Index(총수익지수)",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "332610.KS"
+  },
+  {
+    "ticker": "A182490",
+    "code": "182490",
+    "name": "TIGER 단기선진하이일드(합성 H)",
+    "aum": 82.28340523,
+    "index": "Markit iBoxx USD Liquid High Yield 0-5 year Index",
+    "assetType": "안전",
+    "category": "해외채권_회사채",
+    "yahooSymbol": "182490.KS"
+  },
+  {
+    "ticker": "A453850",
+    "code": "453850",
+    "name": "ACE 미국30년국채액티브(H)",
+    "aum": 18199.57746795,
+    "index": "Bloomberg U.S Treasury 20+ Year Total Return Index",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "453850.KS"
+  },
+  {
+    "ticker": "A458250",
+    "code": "458250",
+    "name": "TIGER 미국30년국채스트립액티브(합성 H)",
+    "aum": 6231.06938043,
+    "index": "ICE BofA Long US Treasury Principal STRIPS Index",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "458250.KS"
+  },
+  {
+    "ticker": "A484790",
+    "code": "484790",
+    "name": "KODEX 미국30년국채액티브(H)",
+    "aum": 5933.83907378,
+    "index": "KEDI-KAP 미국 국채 20+ 지수(TR)",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "484790.KS"
+  },
+  {
+    "ticker": "A329750",
+    "code": "329750",
+    "name": "TIGER 미국달러단기채권액티브",
+    "aum": 4708.44481929,
+    "index": "KIS U.S. TREASURY BOND 0-1Y 지수",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "329750.KS"
+  },
+  {
+    "ticker": "A472870",
+    "code": "472870",
+    "name": "RISE 미국30년국채엔화노출(합성 H)",
+    "aum": 3570.25812557,
+    "index": "KIS 미국채30년 엔화노출 지수(USD/JPY 헤지)(총수익지수)",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "472870.KS"
+  },
+  {
+    "ticker": "A476760",
+    "code": "476760",
+    "name": "ACE 미국30년국채액티브",
+    "aum": 3171.01357445,
+    "index": "Bloomberg U.S Treasury 20+ Year Total Return Index",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "476760.KS"
+  },
+  {
+    "ticker": "A305080",
+    "code": "305080",
+    "name": "TIGER 미국채10년선물",
+    "aum": 2446.30667878,
+    "index": "S&P 10-Year U.S. Treasury Note Futures(ER)",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "305080.KS"
+  },
+  {
+    "ticker": "A308620",
+    "code": "308620",
+    "name": "KODEX 미국10년국채선물",
+    "aum": 1137.82528228,
+    "index": "S&P 10-Year U.S. Treasury Note Futures KRW(ER)",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "308620.KS"
+  },
+  {
+    "ticker": "A476750",
+    "code": "476750",
+    "name": "ACE 미국30년국채엔화노출액티브(H)",
+    "aum": 859.82195182,
+    "index": "Bloomberg U.S. Treasury 20+ Year Total Return Index T1530 JPY Currency Hedged",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "476750.KS"
+  },
+  {
+    "ticker": "A489000",
+    "code": "489000",
+    "name": "PLUS 일본엔화초단기국채(합성)",
+    "aum": 219.46019949,
+    "index": "KAP 일본 단기 국채 지수(총수익)",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "489000.KS"
+  },
+  {
+    "ticker": "A267440",
+    "code": "267440",
+    "name": "RISE 미국장기국채선물(H)",
+    "aum": 51.07226581,
+    "index": "S&P U.S. Treasury Bond Futures Excess Return Index",
+    "assetType": "안전",
+    "category": "해외채권_종합",
+    "yahooSymbol": "267440.KS"
+  },
+  {
+    "ticker": "A273130",
+    "code": "273130",
+    "name": "KODEX 종합채권(AA-이상)액티브",
+    "aum": 38484.33664811,
+    "index": "KAP 한국종합채권지수",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "273130.KS"
+  },
+  {
+    "ticker": "A385540",
+    "code": "385540",
+    "name": "RISE 종합채권(A-이상)액티브",
+    "aum": 17736.85026174,
+    "index": "KIS 종합채권 지수(A-이상)(총수익지수)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "385540.KS"
+  },
+  {
+    "ticker": "A0061Z0",
+    "code": "0061Z0",
+    "name": "RISE 단기특수은행채액티브",
+    "aum": 12842.76049592,
+    "index": "KAP 단기 특수은행채 지수(시장가격)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "0061Z0.KS"
+  },
+  {
+    "ticker": "A451540",
+    "code": "451540",
+    "name": "TIGER 종합채권(AA-이상)액티브",
+    "aum": 10133.53245855,
+    "index": "KIS 종합채권 AA-이상 총수익 지수(Total return Index)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "451540.KS"
+  },
+  {
+    "ticker": "A438330",
+    "code": "438330",
+    "name": "TIGER 투자등급회사채액티브",
+    "aum": 6983.99711172,
+    "index": "KIS 투자등급회사채 지수(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "438330.KS"
+  },
+  {
+    "ticker": "A0016X0",
+    "code": "0016X0",
+    "name": "SOL 중단기회사채(A-이상)액티브",
+    "aum": 3668.96247669,
+    "index": "KIS 중단기크레딧플러스채권(AA+~A-)지수(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "0016X0.KS"
+  },
+  {
+    "ticker": "A363570",
+    "code": "363570",
+    "name": "KODEX 장기종합채권(AA-이상)액티브",
+    "aum": 3199.70435663,
+    "index": "KAP 한국장기종합채권지수(AA-이상, 총수익)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "363570.KS"
+  },
+  {
+    "ticker": "A278620",
+    "code": "278620",
+    "name": "PLUS 단기채권액티브",
+    "aum": 531.67814341,
+    "index": "KAP 투자적격 크레딧 채권 1년지수(A-이상,총수익)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "278620.KS"
+  },
+  {
+    "ticker": "A336160",
+    "code": "336160",
+    "name": "RISE 금융채액티브",
+    "aum": 417.47406154,
+    "index": "KIS 종합채권금융채 2.5-3Y 지수(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_회사채",
+    "yahooSymbol": "336160.KS"
+  },
+  {
+    "ticker": "A157450",
+    "code": "157450",
+    "name": "TIGER 단기통안채",
+    "aum": 9750.16035376,
+    "index": "KIS MSB 6M(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "157450.KS"
+  },
+  {
+    "ticker": "A114260",
+    "code": "114260",
+    "name": "KODEX 국고채3년",
+    "aum": 5352.66507671,
+    "index": "MKF 국고채지수(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "114260.KS"
+  },
+  {
+    "ticker": "A148070",
+    "code": "148070",
+    "name": "KIWOOM 국고채10년",
+    "aum": 4925.47335621,
+    "index": "KIS 국고채 10년(총수익)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "148070.KS"
+  },
+  {
+    "ticker": "A439870",
+    "code": "439870",
+    "name": "KODEX 국고채30년액티브",
+    "aum": 3549.37203357,
+    "index": "KAP 국고채 30년 총수익 지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "439870.KS"
+  },
+  {
+    "ticker": "A302190",
+    "code": "302190",
+    "name": "TIGER 중장기국채",
+    "aum": 2950.45663583,
+    "index": "KIS 국채 3-10년 지수(시장가격지수)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "302190.KS"
+  },
+  {
+    "ticker": "A272560",
+    "code": "272560",
+    "name": "RISE 단기국공채액티브",
+    "aum": 1915.40088973,
+    "index": "KIS 종합채권국공채3M~1.5Y지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "272560.KS"
+  },
+  {
+    "ticker": "A114100",
+    "code": "114100",
+    "name": "RISE 국고채3년",
+    "aum": 1797.69265214,
+    "index": "KTB index(시장가격)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "114100.KS"
+  },
+  {
+    "ticker": "A451530",
+    "code": "451530",
+    "name": "TIGER 국고채30년스트립액티브",
+    "aum": 1444.49871945,
+    "index": "KIS STRIP 30Y Index(총수익지수)",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "451530.KS"
+  },
+  {
+    "ticker": "A298340",
+    "code": "298340",
+    "name": "PLUS 국채선물3년",
+    "aum": 599.66833863,
+    "index": "F-KTB 지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "298340.KS"
+  },
+  {
+    "ticker": "A426150",
+    "code": "426150",
+    "name": "WON 대한민국국고채액티브",
+    "aum": 530.40510346,
+    "index": "KAP 한국 국고채 총수익 지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "426150.KS"
+  },
+  {
+    "ticker": "A152380",
+    "code": "152380",
+    "name": "KODEX 국채선물10년",
+    "aum": 401.54518526,
+    "index": "10년국채선물지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "152380.KS"
+  },
+  {
+    "ticker": "A397420",
+    "code": "397420",
+    "name": "RISE 국채선물5년추종",
+    "aum": 51.59099682,
+    "index": "5년 국채선물 추종 지수",
+    "assetType": "안전",
+    "category": "국내채권_종합",
+    "yahooSymbol": "397420.KS"
+  }
+]
